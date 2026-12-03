@@ -1,14 +1,24 @@
 # 망고스틴 (2026-12-03)
 
+![미리보기](preview.png)
+
 파일 이름을 누르면 바로 받아져요.
 
-| ID | 테마 | 안드로이드 | 아이폰 |
-|---|---|---|---|
-| 1 | 라이트 (민트) | [mangosteen_light_1.0.4.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_light_1.0.4.apk) | [mangosteen_light_1.0.4.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_light_1.0.4.ktheme) |
-| 2 | 캬라멜 | [mangosteen_caramel_1.0.3.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_caramel_1.0.3.apk) | [mangosteen_caramel_1.0.3.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_caramel_1.0.3.ktheme) |
-| 3 | 다크 | [mangosteen_dark_1.1.3.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_dark_1.1.3.apk) | [mangosteen_dark_1.1.3.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_dark_1.1.3.ktheme) |
+## 안드로이드 (.apk)
 
-![미리보기](preview.png)
+| ID | 테마 | 파일 |
+|---|---|---|
+| 1 | 라이트 | [mangosteen_light_1.0.4.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_light_1.0.4.apk) |
+| 2 | 캬라멜 | [mangosteen_caramel_1.0.3.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_caramel_1.0.3.apk) |
+| 3 | 다크 | [mangosteen_dark_1.1.3.apk](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_dark_1.1.3.apk) |
+
+## 아이폰 (.ktheme)
+
+| ID | 테마 | 파일 |
+|---|---|---|
+| 1 | 라이트 | [mangosteen_light_1.0.4.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_light_1.0.4.ktheme) |
+| 2 | 캬라멜 | [mangosteen_caramel_1.0.3.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_caramel_1.0.3.ktheme) |
+| 3 | 다크 | [mangosteen_dark_1.1.3.ktheme](https://github.com/burnished-bkspc/themes/raw/main/mangosteen/mangosteen_dark_1.1.3.ktheme) |
 
 ## 바뀐 점
 
