@@ -8,6 +8,8 @@
 |---|---|---|---|
 | 1-1 | 망고스틴 (망고 · 스틴) 라이트 · 캬라멜 · 다크 | 라이트 1.0.4, 캬라멜 1.0.3, 다크 1.1.3 | [mangosteen](https://github.com/burnished-bkspc/themes/tree/main/mangosteen) |
 
+![망고스틴 미리보기](mangosteen/preview.png)
+
 ## 2. 받을 파일
 
 | ID | 기기 | 파일 |
