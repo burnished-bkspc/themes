@@ -9,6 +9,7 @@
 | ID | 테마 | 받기 |
 |---|---|---|
 | 1-1 | 망고스틴 (라이트 1.0.4 · 캬라멜 1.0.3 · 다크 1.1.3) | [mangosteen](https://github.com/burnished-bkspc/themes/tree/main/mangosteen) |
+| 1-2 | 엄씨랑 둘기 (라이트 1.0.5 · 다크 1.0.6) | [umsee_dulgi](https://github.com/burnished-bkspc/themes/tree/main/umsee_dulgi) |
 
 ## 2. 받을 파일
 
