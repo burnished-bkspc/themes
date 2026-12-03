@@ -1,12 +1,12 @@
 # themes
 
-개인 카카오톡 테마 배포 페이지예요. 파일은 [Releases](https://github.com/burnished-bkspc/themes/releases)에서 받아요.
+개인 카카오톡 테마 배포 페이지예요. 테마별 폴더에서 파일을 받아요.
 
 ## 1. 테마 목록
 
-| ID | 테마 | 버전 | 릴리즈 |
+| ID | 테마 | 버전 | 받기 |
 |---|---|---|---|
-| 1-1 | 망고스틴 (망고 · 스틴) 라이트 · 캬라멜 · 다크 | 라이트 1.0.4, 캬라멜 1.0.3, 다크 1.1.3 | [mangosteen-2026.12.03](https://github.com/burnished-bkspc/themes/releases/tag/mangosteen-2026.12.03) |
+| 1-1 | 망고스틴 (망고 · 스틴) 라이트 · 캬라멜 · 다크 | 라이트 1.0.4, 캬라멜 1.0.3, 다크 1.1.3 | [mangosteen](https://github.com/burnished-bkspc/themes/tree/main/mangosteen) |
 
 ## 2. 받을 파일
 
